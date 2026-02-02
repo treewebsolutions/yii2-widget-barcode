@@ -1,5 +1,5 @@
 {
-	"name": "twsro/yii2-widget-barcode",
+	"name": "treewebsolutions/yii2-widget-barcode",
 	"description": "Yii2 Barcode Widget",
 	"keywords": ["yii2", "barcode", "widget", "tws"],
 	"type": "yii2-extension",
