@@ -1,0 +1,7 @@
+{
+"version": 3,
+"mappings": "AAGA,eAAgB;EACf,OAAO,EAAE,KAAK;EACd,SAAS,EAAE,IAAI;EACf,MAAM,EAAE,IAAI",
+"sources": ["yii.barcode.scss"],
+"names": [],
+"file": "yii.barcode.css"
+}
